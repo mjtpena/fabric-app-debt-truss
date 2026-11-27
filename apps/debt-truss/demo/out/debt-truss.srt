@@ -1,0 +1,99 @@
+1
+00:00:03,208 --> 00:00:06,807
+Steel bridges stay standing because crews paint the
+
+2
+00:00:06,807 --> 00:00:09,348
+girders in order of rust, not noise.
+
+3
+00:00:10,288 --> 00:00:14,397
+Truss turns your technical-debt register into a five-span
+
+4
+00:00:14,397 --> 00:00:17,568
+through-truss bridge across a river at dusk.
+
+5
+00:00:18,368 --> 00:00:22,431
+Each span is a codebase area, member thickness is principal
+
+6
+00:00:22,431 --> 00:00:26,218
+hours, and oxide blooms at the rate of sprint interest.
+
+7
+00:00:27,023 --> 00:00:29,613
+The water mark on the left pier shows the
+
+8
+00:00:29,613 --> 00:00:33,973
+debt service ratio sitting above the fifteen-percent saturation line.
+
+9
+00:00:34,774 --> 00:00:38,151
+Switching to the Status lens highlights the swing-stage
+
+10
+00:00:38,151 --> 00:00:40,914
+scaffolds on members planned for this sprint.
+
+11
+00:00:41,722 --> 00:00:44,698
+Today flags a fourteen-hour interest claim with no
+
+12
+00:00:44,698 --> 00:00:47,912
+recent reading, which is blocked from sprint planning.
+
+13
+00:00:48,711 --> 00:00:51,173
+The list view uses the exact same rank
+
+14
+00:00:51,173 --> 00:00:53,441
+order as the bridge for every lens.
+
+15
+00:00:54,253 --> 00:00:59,697
+Paint plan runs the avalanche planner: highest interest rate first, never exceeding
+
+16
+00:00:59,697 --> 00:01:03,763
+the sprint budget, with partial chunks of at least four hours.
+
+17
+00:01:04,563 --> 00:01:08,173
+Because the team is debt-saturated, the planner suggests
+
+18
+00:01:08,173 --> 00:01:11,073
+raising the sprint debt share by five points.
+
+19
+00:01:11,881 --> 00:01:15,394
+Rust survey logs new debt with live break-even math
+
+20
+00:01:15,394 --> 00:01:19,871
+and enforces lead-only acceptance with a twenty-character reason.
+
+21
+00:01:20,679 --> 00:01:24,345
+Swing stage records paydown hours so fresh grey-blue
+
+22
+00:01:24,345 --> 00:01:27,729
+paint wipes across the bridge as work completes.
+
+23
+00:01:28,544 --> 00:01:32,383
+Gauge reading captures measured interest from incident logs or
+
+24
+00:01:32,383 --> 00:01:35,294
+CI timings so claims are verified, not guessed.
+
+25
+00:01:36,104 --> 00:01:42,134
+Inspection report produces a printable before-and-after summary of retired interest for the quarter.
